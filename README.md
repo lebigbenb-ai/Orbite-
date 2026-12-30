@@ -1,2 +1,2 @@
-# Orbite-
-ORBIT — Intelligent Device Management Platform
+# ORBIT
+### Intelligent Device Management Platform
